@@ -1,0 +1,15 @@
+# --- Security ---
+.env
+*.env
+
+# --- Python / FastAPI Backend ---
+server/venv/
+__pycache__/
+*.pyc
+
+# --- Next.js / React Frontend ---
+client/node_modules/
+client/.next/
+client/out/
+client/build/
+.DS_Store
